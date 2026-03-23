@@ -1,0 +1,12 @@
+<h1>Soundboard</h1>
+<button onclick="play('pop')">Pop</button>
+<button onclick="play('ding')">Ding</button>
+<button onclick="play('boing')">Boing</button>
+
+<audio id="pop" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+<audio id="ding" src="https://www.soundjay.com/buttons/sounds/button-09.mp3"></audio>
+<audio id="boing" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<script>
+function play(id){ document.getElementById(id).play(); }
+</script>
